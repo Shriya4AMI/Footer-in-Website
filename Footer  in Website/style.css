@@ -1,0 +1,41 @@
+.footer{
+    background-color: lightpink;
+    color: gold;
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+}
+.footer-section{
+    width: 30%;
+    margin-bottom: 20px;
+}
+.footer-section h3{
+    border: 2px solid blueviolet ;
+    padding-bottom: 5px;
+}
+.footer-section ul{
+    padding: 10px;
+}
+.footer-section li{
+    margin: 8px 0;
+}
+.footer-section a{
+    color: lightgoldenrodyellow;
+    text-decoration: none;
+}
+.footer-section:hover{
+    text-decoration: underline;
+}
+.footer-section button{
+    padding: 10px,20px;
+}
+.footer-bottom{
+    background-color: cornflowerblue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.footer-bottom a{
+    color: plum;
+    text-decoration: none;
+}
